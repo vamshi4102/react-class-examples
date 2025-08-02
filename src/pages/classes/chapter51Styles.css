@@ -1,0 +1,14 @@
+.form{
+    padding:25px;
+    background-color: azure;
+}
+.input{
+    padding:10px;
+    border:1px solid #ccc;
+}
+.error{
+    color: red;
+}
+span{
+    color: red;
+}

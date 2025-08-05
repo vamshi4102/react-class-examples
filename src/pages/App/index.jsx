@@ -3,15 +3,22 @@ import ChapterFourThree from "../classes/chapter4-3";
 import Chapter432 from "../classes/chapter432";
 import UseStateChapter from "../classes/chapter4-4";
 import ChapterFiveOne from "../classes/chapter5-1";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import AboutUs from "./aboutus";
+import ContactUs from "./contactus";
+import Profile from "./profile";
+import Search from "./search";
 function App() {
   return (
-    <>
-      {/* <ChapterFour /> */}
-      {/* <ChapterFourThree /> */}
-      {/* <Chapter432 /> */}
-      {/* <UseStateChapter /> */}
-      <ChapterFiveOne />
-    </>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/about" element={<AboutUs />} />
+        <Route path="/contact" element={<ContactUs />} />
+        <Route path="/search" element={<Search />} />
+        <Route path="/chapter-five" element={<ChapterFiveOne />} />
+        <Route path="/profile/:userId" element={<Profile />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 

@@ -8,10 +8,12 @@ import AboutUs from "./aboutus";
 import ContactUs from "./contactus";
 import Profile from "./profile";
 import Search from "./search";
+import Home from "./home";
 function App() {
   return (
     <BrowserRouter>
       <Routes>
+        <Route path="/" element={<Home />} />
         <Route path="/about" element={<AboutUs />} />
         <Route path="/contact" element={<ContactUs />} />
         <Route path="/search" element={<Search />} />

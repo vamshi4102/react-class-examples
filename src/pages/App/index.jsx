@@ -9,18 +9,21 @@ import ContactUs from "./contactus";
 import Profile from "./profile";
 import Search from "./search";
 import Home from "./home";
+import { AuthProvider } from "../../context/authProvider";
 function App() {
   return (
-    <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<AboutUs />} />
-        <Route path="/contact" element={<ContactUs />} />
-        <Route path="/search" element={<Search />} />
-        <Route path="/chapter-five" element={<ChapterFiveOne />} />
-        <Route path="/profile/:userId" element={<Profile />} />
-      </Routes>
-    </BrowserRouter>
+    <AuthProvider>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<AboutUs />} />
+          <Route path="/contact" element={<ContactUs />} />
+          <Route path="/search" element={<Search />} />
+          <Route path="/chapter-five" element={<ChapterFiveOne />} />
+          <Route path="/profile/:userId" element={<Profile />} />
+        </Routes>
+      </BrowserRouter>
+    </AuthProvider>
   );
 }
 

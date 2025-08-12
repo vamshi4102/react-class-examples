@@ -10,12 +10,14 @@ import Profile from "./profile";
 import Search from "./search";
 import Home from "./home";
 import { AuthProvider } from "../../context/authProvider";
+import HooksPage from "./hooksPage";
 function App() {
   return (
     <AuthProvider>
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/hooks" element={<HooksPage />} />
           <Route path="/about" element={<AboutUs />} />
           <Route path="/contact" element={<ContactUs />} />
           <Route path="/search" element={<Search />} />

@@ -11,6 +11,7 @@ import Search from "./search";
 import Home from "./home";
 import { AuthProvider } from "../../context/authProvider";
 import HooksPage from "./hooksPage";
+import CustomHooks from "./customHooks/";
 function App() {
   return (
     <AuthProvider>
@@ -18,6 +19,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/hooks" element={<HooksPage />} />
+          <Route path="/custom-hook" element={<CustomHooks />} />
           <Route path="/about" element={<AboutUs />} />
           <Route path="/contact" element={<ContactUs />} />
           <Route path="/search" element={<Search />} />

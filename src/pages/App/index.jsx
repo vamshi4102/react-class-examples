@@ -12,13 +12,18 @@ import Home from "./home";
 import { AuthProvider } from "../../context/authProvider";
 import HooksPage from "./hooksPage";
 import CustomHooks from "./customHooks/";
+import ReduxExample from "./redux-example";
+import { Provider } from "react-redux";
+import { store } from "../../redux/store";
 function App() {
   return (
+    <Provider store={store} >
     <AuthProvider>
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/hooks" element={<HooksPage />} />
+          <Route path="/redux" element={<ReduxExample />} />
           <Route path="/custom-hook" element={<CustomHooks />} />
           <Route path="/about" element={<AboutUs />} />
           <Route path="/contact" element={<ContactUs />} />
@@ -28,6 +33,7 @@ function App() {
         </Routes>
       </BrowserRouter>
     </AuthProvider>
+    </Provider>
   );
 }
 

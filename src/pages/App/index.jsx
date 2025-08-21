@@ -15,6 +15,7 @@ import CustomHooks from "./customHooks/";
 import ReduxExample from "./redux-example";
 import { Provider } from "react-redux";
 import { store } from "../../redux/store";
+import Api from "./api";
 function App() {
   return (
     <Provider store={store} >
@@ -23,6 +24,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/hooks" element={<HooksPage />} />
+          <Route path="/api" element={<Api />} />
           <Route path="/redux" element={<ReduxExample />} />
           <Route path="/custom-hook" element={<CustomHooks />} />
           <Route path="/about" element={<AboutUs />} />
